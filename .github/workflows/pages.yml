@@ -12,24 +12,19 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Assemble public site
-        run: |
-          mkdir -p public/assets/{proyectos,fotografias,pinturas,ilustraciones}
-          cp index.html proyecto.html sobre-mi.html styles.css app.js project.js common.js public/
-          for project in brutal dictador f1 laboratorio mnad mnf ocampo; do cp -R "assets/proyectos/$project" "public/assets/proyectos/"; done
-          cp assets/fotografias/cata-retrato.webp public/assets/fotografias/
-          cp assets/pinturas/{lienzo-azul.webp,figura-violeta.webp,retrato-amarillo.webp} public/assets/pinturas/
-          cp assets/ilustraciones/{iconos-argentina.webp,nada-es-mio.webp,infoxicacion-001.webp} public/assets/ilustraciones/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install and build static site
+        run: npm ci && npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: public
+          path: dist
   deploy:
     environment:
       name: github-pages

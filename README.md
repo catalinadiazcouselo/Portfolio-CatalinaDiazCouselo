@@ -15,3 +15,7 @@ Las familias Kuhlman y Neulis Sans se solicitan desde el kit Adobe Fonts `eqh6sf
 ## Alcance actual
 
 Las siete fichas muestran recursos propios y los textos base disponibles. Los metadatos marcados como pendientes en `documentacion/CONTENIDOS.md` se omiten. Las miniaturas de video no reproducen contenido hasta confirmar qué enlace corresponde a cada proyecto. Esta primera versión no incluye CV público.
+
+## Comprobación visual de esta versión
+
+El build se genera con `npm ci` y `npm run build`. Three.js está empaquetado localmente por Vite, no se carga desde un CDN. Las capturas reales de Chromium se guardan en `qa-captures/desktop-1440x900.png`, `qa-captures/mobile-390x844.png` y las variantes de ficha editorial. El build revisado no contiene `fuentes-privadas`, documentación ni referencias. La publicación continúa dependiendo de habilitar GitHub Pages con GitHub Actions en el repositorio.
