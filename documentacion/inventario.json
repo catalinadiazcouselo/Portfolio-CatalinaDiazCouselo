@@ -1,0 +1,517 @@
+{
+  "proyectos": {
+    "ocampo": [
+      "assets/proyectos/ocampo/tres-botellas.webp",
+      "assets/proyectos/ocampo/blanco.webp",
+      "assets/proyectos/ocampo/tinto.webp",
+      "assets/proyectos/ocampo/rosa.webp"
+    ],
+    "mnad": [
+      "assets/proyectos/mnad/portada-001.webp",
+      "assets/proyectos/mnad/portada-002.webp",
+      "assets/proyectos/mnad/portada-003.webp",
+      "assets/proyectos/mnad/suplemento-002.webp",
+      "assets/proyectos/mnad/suplemento-003.webp",
+      "assets/proyectos/mnad/suplemento-004.webp",
+      "assets/proyectos/mnad/mockup-001.webp",
+      "assets/proyectos/mnad/mockup-002.webp",
+      "assets/proyectos/mnad/mockup-003.webp",
+      "assets/proyectos/mnad/mockup-004.webp",
+      "assets/proyectos/mnad/mockup-005.webp",
+      "assets/proyectos/mnad/mockup-006.webp",
+      "assets/proyectos/mnad/mockup-007.webp",
+      "assets/proyectos/mnad/web-7.webp",
+      "assets/proyectos/mnad/web-11.webp",
+      "assets/proyectos/mnad/web-21.webp",
+      "assets/proyectos/mnad/web-22.webp",
+      "assets/proyectos/mnad/web-30.webp",
+      "assets/proyectos/mnad/web-44.webp",
+      "assets/proyectos/mnad/web-50.webp"
+    ],
+    "mnf": [
+      "assets/proyectos/mnf/mockup-17.webp",
+      "assets/proyectos/mnf/mockup-34.webp",
+      "assets/proyectos/mnf/mockup-35.webp",
+      "assets/proyectos/mnf/mockup-48.webp",
+      "assets/proyectos/mnf/proceso-104.webp",
+      "assets/proyectos/mnf/proceso-106.webp",
+      "assets/proyectos/mnf/proceso-108.webp",
+      "assets/proyectos/mnf/proceso-110.webp",
+      "assets/proyectos/mnf/proceso-219.webp",
+      "assets/proyectos/mnf/proceso-220.webp",
+      "assets/proyectos/mnf/proceso-276.webp",
+      "assets/proyectos/mnf/proceso-277.webp",
+      "assets/proyectos/mnf/proceso-302.webp",
+      "assets/proyectos/mnf/proceso-360.webp"
+    ],
+    "f1": [
+      "assets/proyectos/f1/infografia-001.webp",
+      "assets/proyectos/f1/detalle-1.webp",
+      "assets/proyectos/f1/detalle-2.webp",
+      "assets/proyectos/f1/detalle-3.webp",
+      "assets/proyectos/f1/detalle-4.webp"
+    ],
+    "dictador": [
+      "assets/proyectos/dictador/infografia.webp",
+      "assets/proyectos/dictador/memoria-afiche.webp",
+      "assets/proyectos/dictador/pieza-001.webp",
+      "assets/proyectos/dictador/frame-01.webp",
+      "assets/proyectos/dictador/frame-02.webp",
+      "assets/proyectos/dictador/frame-03.webp",
+      "assets/proyectos/dictador/frame-04.webp"
+    ],
+    "laboratorio": [
+      "assets/proyectos/laboratorio/escena.webp",
+      "assets/proyectos/laboratorio/detalle-escena.webp",
+      "assets/proyectos/laboratorio/consola.webp",
+      "assets/proyectos/laboratorio/consola-2.webp",
+      "assets/proyectos/laboratorio/quimica.webp",
+      "assets/proyectos/laboratorio/detalle-quimica.webp",
+      "assets/proyectos/laboratorio/quimica-2.webp",
+      "assets/proyectos/laboratorio/proceso-031.webp",
+      "assets/proyectos/laboratorio/proceso-032.webp",
+      "assets/proyectos/laboratorio/proceso-034.webp",
+      "assets/proyectos/laboratorio/proceso-035.webp",
+      "assets/proyectos/laboratorio/proceso-036.webp",
+      "assets/proyectos/laboratorio/proceso-037.webp"
+    ],
+    "brutal": [
+      "assets/proyectos/brutal/frame-01.webp",
+      "assets/proyectos/brutal/frame-02.webp",
+      "assets/proyectos/brutal/frame-03.webp",
+      "assets/proyectos/brutal/frame-04.webp",
+      "assets/proyectos/brutal/frame-05.webp",
+      "assets/proyectos/brutal/frame-06.webp"
+    ]
+  },
+  "archivos": [
+    {
+      "archivo": "assets/proyectos/ocampo/tres-botellas.webp",
+      "origen": "Mockup tres botellas.webp"
+    },
+    {
+      "archivo": "assets/proyectos/ocampo/blanco.webp",
+      "origen": "Mock up vino blanco.webp"
+    },
+    {
+      "archivo": "assets/proyectos/ocampo/tinto.webp",
+      "origen": "Mockup vino tinto.webp"
+    },
+    {
+      "archivo": "assets/proyectos/ocampo/rosa.webp",
+      "origen": "White_Wine_Bottle_Mockup_2.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/portada-001.webp",
+      "origen": "TAPA_CONTRA_ED1 2.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/proyectos/mnad/portada-002.webp",
+      "origen": "TAPA_CONTRA_ED1 2.pdf",
+      "pagina_pdf": 2
+    },
+    {
+      "archivo": "assets/proyectos/mnad/portada-003.webp",
+      "origen": "TAPA_CONTRA_ED1 2.pdf",
+      "pagina_pdf": 3
+    },
+    {
+      "archivo": "assets/proyectos/mnad/suplemento-002.webp",
+      "origen": "ED1_TP3 2.pdf",
+      "pagina_pdf": 2
+    },
+    {
+      "archivo": "assets/proyectos/mnad/suplemento-003.webp",
+      "origen": "ED1_TP3 2.pdf",
+      "pagina_pdf": 3
+    },
+    {
+      "archivo": "assets/proyectos/mnad/suplemento-004.webp",
+      "origen": "ED1_TP3 2.pdf",
+      "pagina_pdf": 4
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-001.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-002.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 2
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-003.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 3
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-004.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 4
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-005.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 5
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-006.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 6
+    },
+    {
+      "archivo": "assets/proyectos/mnad/mockup-007.webp",
+      "origen": "Mockups_revista_ed1 3.pdf",
+      "pagina_pdf": 7
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-7.webp",
+      "origen": "PHOTO-2025-08-22-18-25-26 5.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-11.webp",
+      "origen": "PHOTO-2025-08-22-18-25-25 5.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-21.webp",
+      "origen": "PHOTO-2025-08-22-18-25-24 5.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-22.webp",
+      "origen": "PHOTO-2025-08-22-18-25-21 4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-30.webp",
+      "origen": "PHOTO-2025-08-22-18-25-24 6.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-44.webp",
+      "origen": "PHOTO-2025-08-22-18-25-26 4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnad/web-50.webp",
+      "origen": "PHOTO-2025-08-22-18-25-23 4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/mockup-17.webp",
+      "origen": "PHOTO-2025-08-22-18-25-24 4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/mockup-34.webp",
+      "origen": "PHOTO-2025-08-22-18-25-24 7.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/mockup-35.webp",
+      "origen": "PHOTO-2025-08-22-18-25-25 4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/mockup-48.webp",
+      "origen": "PHOTO-2025-08-22-18-25-25 3.webp"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-104.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 104
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-106.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 106
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-108.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 108
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-110.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 110
+    },
+    {
+      "archivo": "assets/proyectos/f1/infografia-001.webp",
+      "origen": "CatalinaDiazCouselo_Infografía.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/proyectos/f1/detalle-1.webp",
+      "origen": "CatalinaDiazCouselo_Infografía.pdf",
+      "pagina_pdf": 1,
+      "nota": "recorte de detalle"
+    },
+    {
+      "archivo": "assets/proyectos/f1/detalle-2.webp",
+      "origen": "CatalinaDiazCouselo_Infografía.pdf",
+      "pagina_pdf": 1,
+      "nota": "recorte de detalle"
+    },
+    {
+      "archivo": "assets/proyectos/f1/detalle-3.webp",
+      "origen": "CatalinaDiazCouselo_Infografía.pdf",
+      "pagina_pdf": 1,
+      "nota": "recorte de detalle"
+    },
+    {
+      "archivo": "assets/proyectos/f1/detalle-4.webp",
+      "origen": "CatalinaDiazCouselo_Infografía.pdf",
+      "pagina_pdf": 1,
+      "nota": "recorte de detalle"
+    },
+    {
+      "archivo": "assets/proyectos/dictador/infografia.webp",
+      "origen": "Cantarin - Díaz Couselo.webp"
+    },
+    {
+      "archivo": "assets/proyectos/dictador/memoria-afiche.webp",
+      "origen": "MEMORIA A4.webp"
+    },
+    {
+      "archivo": "assets/proyectos/dictador/pieza-001.webp",
+      "origen": "A2 CMYK - Entrega TP2.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/escena.webp",
+      "origen": "Render-DíazCouselo2.webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/detalle-escena.webp",
+      "origen": "Render-DíazCouselo3.webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/consola.webp",
+      "origen": "Render  escritorio.webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/consola-2.webp",
+      "origen": "Render-DiazCouselo1.webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/quimica.webp",
+      "origen": "Render  quimicos 4 .webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/detalle-quimica.webp",
+      "origen": "Render  quimicos 3 .webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/quimica-2.webp",
+      "origen": "Render  quimicos  .webp"
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-031.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 31
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-032.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 32
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-034.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 34
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-035.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 35
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-036.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 36
+    },
+    {
+      "archivo": "assets/proyectos/laboratorio/proceso-037.webp",
+      "origen": "Informe.pdf",
+      "pagina_pdf": 37
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-01.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 1
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-02.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 4
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-03.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 8
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-04.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 12
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-05.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 16
+    },
+    {
+      "archivo": "assets/proyectos/brutal/frame-06.webp",
+      "origen": "Diaz Couselo TP1.mp4",
+      "segundo": 18
+    },
+    {
+      "archivo": "assets/proyectos/dictador/frame-01.webp",
+      "origen": "Creditos - Cantarini - Diaz Couselo.mp4",
+      "segundo": 1
+    },
+    {
+      "archivo": "assets/proyectos/dictador/frame-02.webp",
+      "origen": "Creditos - Cantarini - Diaz Couselo.mp4",
+      "segundo": 5
+    },
+    {
+      "archivo": "assets/proyectos/dictador/frame-03.webp",
+      "origen": "Creditos - Cantarini - Diaz Couselo.mp4",
+      "segundo": 10
+    },
+    {
+      "archivo": "assets/proyectos/dictador/frame-04.webp",
+      "origen": "Creditos - Cantarini - Diaz Couselo.mp4",
+      "segundo": 15
+    },
+    {
+      "archivo": "assets/pinturas/figura-azul.webp",
+      "origen": "IMG_1248.webp"
+    },
+    {
+      "archivo": "assets/pinturas/figura-violeta.webp",
+      "origen": "IMG_3586.webp"
+    },
+    {
+      "archivo": "assets/pinturas/retrato-amarillo.webp",
+      "origen": "IMG_5690.webp"
+    },
+    {
+      "archivo": "assets/pinturas/lienzo-azul.webp",
+      "origen": "IMG_6310.webp"
+    },
+    {
+      "archivo": "assets/pinturas/lienzo-azul-detalle-textura.webp",
+      "origen": "IMG_6318.webp"
+    },
+    {
+      "archivo": "assets/pinturas/lienzo-azul-detalle-rostro.webp",
+      "origen": "IMG_6319.webp"
+    },
+    {
+      "archivo": "assets/ilustraciones/iconos-argentina.webp",
+      "origen": "DiazCouselo_Iconos.webp"
+    },
+    {
+      "archivo": "assets/ilustraciones/mapa-el-nino.webp",
+      "origen": "CatalinaDíazCouselo_Mapa.webp"
+    },
+    {
+      "archivo": "assets/ilustraciones/nada-es-mio.webp",
+      "origen": "Glued_Poster_Mockup_no_1.webp"
+    },
+    {
+      "archivo": "assets/ilustraciones/infoxicacion-001.webp",
+      "origen": "DiazCouselo_IlusEditorial.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/ilustraciones/infoxicacion-002.webp",
+      "origen": "DiazCouselo_IlusEditorial.pdf",
+      "pagina_pdf": 2
+    },
+    {
+      "archivo": "assets/ilustraciones/lanzamientos-001.webp",
+      "origen": "DiazCouselo_GraficoIllustrator.pdf",
+      "pagina_pdf": 1
+    },
+    {
+      "archivo": "assets/fotografias/cata-retrato.webp",
+      "origen": "IMG_2243.webp"
+    },
+    {
+      "archivo": "assets/fotografias/cata-vestuario.webp",
+      "origen": "25C6D161-8B00-43F2-BE2C-CE93F0E67A93.webp"
+    },
+    {
+      "archivo": "assets/fotografias/cata-louvre.webp",
+      "origen": "DSCF1465 2.webp"
+    },
+    {
+      "archivo": "assets/fotografias/teo-sillon.webp",
+      "origen": "IMG_3908.webp"
+    },
+    {
+      "archivo": "assets/fotografias/teo-retrato.webp",
+      "origen": "IMG_4675.webp"
+    },
+    {
+      "archivo": "assets/fotografias/teo-postura.webp",
+      "origen": "IMG_4504.webp"
+    },
+    {
+      "archivo": "assets/fotografias/teo-cuerpo.webp",
+      "origen": "140f6b44-3980-41fe-a932-e50e604d4ab0.webp"
+    },
+    {
+      "archivo": "referencias/01-editorial-brutal-aprobada.webp",
+      "origen": "a_clean_editorial_portfolio_project_page_in_the_sa.png"
+    },
+    {
+      "archivo": "referencias/02-sobre-mi-retrato-aprobada.webp",
+      "origen": "imagegen.png"
+    },
+    {
+      "archivo": "referencias/03-casa-materialidad-aprobada-parcial.webp",
+      "origen": "a_detailed_stylized_paper_cut_collage_illustration.png"
+    },
+    {
+      "archivo": "referencias/04-casa-atmosfera-aprobada-parcial.webp",
+      "origen": "a_detailed_stylized_paper_craft_stop_motion_style.png"
+    },
+    {
+      "archivo": "referencias/05-responsive-referencia-parcial.webp",
+      "origen": "a_two_panel_ui_design_mockup_on_the_left_a_deskto.png"
+    },
+    {
+      "archivo": "referencias/06-casa-materialidad-desktop-parcial.webp",
+      "origen": "a_wide_detailed_paper_craft_collage_illustration.png"
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-219.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 219
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-220.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 220
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-276.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 276
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-277.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 277
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-302.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 302
+    },
+    {
+      "archivo": "assets/proyectos/mnf/proceso-360.webp",
+      "origen": "TP3+FINAL-comprimido 3.pdf",
+      "pagina_pdf": 360
+    }
+  ]
+}
